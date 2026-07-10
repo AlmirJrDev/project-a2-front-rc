@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* --- Tokens shadcn mapeados para a identidade "A dois" --- */
+    --background: 0 0% 100%; /* branco */
+    --foreground: 276 10% 15%; /* ink #26222A */
+
+    --card: 335 71% 95%; /* blush #FCEBF1 */
+    --card-foreground: 276 10% 15%;
+
+    --primary: 337 78% 53%; /* rose #E42C67 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 335 55% 92%; /* blush-deep */
+    --secondary-foreground: 334 82% 39%; /* crimson */
+
+    --muted: 330 20% 96%;
+    --muted-foreground: 276 5% 60%; /* muted #9A94A0 */
+
+    --accent: 334 82% 39%; /* crimson #B31251 */
+    --accent-foreground: 0 0% 100%;
+
+    --border: 330 20% 92%; /* line #EFE7EC */
+    --input: 330 33% 97%; /* input-bg #FBF5F8 */
+    --ring: 337 78% 53%; /* rose */
+
+    --radius: 0.875rem; /* 14px — radius.md do design */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
